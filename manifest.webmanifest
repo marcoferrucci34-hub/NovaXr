@@ -1,0 +1,10 @@
+{
+  "name": "NovaXR",
+  "short_name": "NovaXR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#070b18",
+  "theme_color": "#070b18"
+}
